@@ -1,0 +1,10 @@
+                      precision    recall  f1-score   support
+
+            cataract       0.91      0.93      0.92       157
+diabetic_retinopathy       0.99      0.90      0.94       637
+            glaucoma       0.70      0.83      0.76       152
+              normal       0.90      0.94      0.92       624
+
+            accuracy                           0.91      1570
+           macro avg       0.87      0.90      0.88      1570
+        weighted avg       0.92      0.91      0.91      1570
